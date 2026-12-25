@@ -196,10 +196,9 @@ h1, h2, h3, p { margin-top: 0; }
 .faq .section-heading h2 { margin-bottom: 0; font-size: clamp(28px, 3.7vw, 33px); letter-spacing: 0; }
 .faq-list { width: min(540px, 100%); margin: auto; display: grid; gap: 12px; }
 .faq-item { border: 0; border-radius: 10px; background: #fff; box-shadow: none; }
-.faq-item summary { position: relative; padding: 14px 45px 14px 20px; list-style: none; cursor: pointer; font-size: 15px; font-weight: 700; line-height: 21px; }
-.faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::after { position: absolute; top: 50%; right: 20px; color: var(--orange); content: "+"; font-size: 19px; font-weight: 500; transform: translateY(-50%); }
-.faq-item[open] summary::after { content: "−"; }
+.faq-question { position: relative; width: 100%; padding: 14px 45px 14px 20px; border: 0; border-radius: 10px; color: inherit; background: #fff; text-align: left; font: inherit; cursor: pointer; font-size: 15px; font-weight: 700; line-height: 21px; }
+.faq-question::after { position: absolute; top: 50%; right: 20px; color: var(--orange); content: "+"; font-size: 19px; font-weight: 500; transform: translateY(-50%); }
+.faq-question[aria-expanded="true"]::after { content: "−"; }
 .faq-item p { padding: 0 20px 16px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
 .faq-link { display: block; width: max-content; margin: 32px auto 0; color: var(--orange-dark); font-size: 13px; font-weight: 700; }
 .faq-link:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -275,7 +274,7 @@ h1, h2, h3, p { margin-top: 0; }
   .faq { padding: 36px 6% 42px; }
   .faq .section-heading { margin-bottom: 26px; }
   .faq .section-heading h2 { font-size: 27px; }
-  .faq-item summary { padding: 14px 40px 14px 14px; font-size: 12px; }
+  .faq-question { padding: 14px 40px 14px 14px; font-size: 12px; }
   .faq-item p { padding: 0 14px 14px; font-size: 12px; }
   .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 27px 20px; }
   .footer-about { grid-column: 1 / -1; }
